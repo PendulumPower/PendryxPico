@@ -10,3 +10,4 @@ PCB Design:
 PCB Model:
 <img width="1220" height="843" alt="image" src="Pendryx Pico/Images/ModelFront.png" />
 <img width="1220" height="843" alt="image" src="Pendryx Pico/Images/ModelBack.png" />
+Costs: BOM.csv is in the files, shipping+Tax/tariffs+those components to make 2 boards is $42.88. There is also the PCB manufacturing cost, which we'll call $10. So around $55 in total.
